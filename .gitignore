@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# PyInstaller and Build Outputs
+build/
+dist/
+*.spec
+voitext_setup.iss
+voitext.ico
+voitext_icon.png
+.checkmark.png
+
+# Configuration and runtime files
+voitext_config.json
+
+# Agent workspace files
+.agent.md
+.agents/
